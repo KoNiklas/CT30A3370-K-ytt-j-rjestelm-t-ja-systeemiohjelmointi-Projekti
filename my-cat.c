@@ -26,3 +26,8 @@ int main(int argc, char *argv[])
     /* Kun tiedostonimiä ei annettu, silmukka ei käynnisty ja ohjelma onnistuu. */
     return 0;
 }
+
+/*
+ * ChatGPT:tä käytettiin tämän ohjelman koodin luonnostelun
+ * ja testausvirheiden selvittämisen tukena.
+ */
