@@ -141,3 +141,8 @@ int main(int argc, char *argv[])
 
     return 0;
 }
+
+/*
+ * ChatGPT:tä käytettiin tämän ohjelman koodin luonnostelun
+ * ja testausvirheiden selvittämisen tukena.
+ */
