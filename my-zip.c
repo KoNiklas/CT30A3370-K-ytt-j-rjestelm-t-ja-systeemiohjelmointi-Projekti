@@ -58,3 +58,9 @@ int main(int argc, char *argv[])
 
     return 0;
 }
+
+/*
+ * Tehtävänannon ja RLE-muodon lähde:
+ * https://github.com/remzi-arpacidusseau/ostep-projects
+ * ChatGPT:tä käytettiin koodin luonnostelun ja testauksen tukena.
+ */
